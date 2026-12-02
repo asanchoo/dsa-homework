@@ -1,0 +1,403 @@
+name,model_year,origin,cylinders,engine_l,horsepower,weight_kg,acceleration,l_100km
+honda civic cvcc,1978,japan,4,1.5,60,816,16.4,6.5
+ford galaxie 500,1972,usa,8,5.8,153,1873,13.0,16.8
+volvo 144ea,1973,europe,4,2.0,112,1301,15.5,12.4
+chevrolet vega,1974,USA,4,2.3,75,1153,17.0,9.4
+nissan stanza xe,1982,japan,4,2.0,88,980,14.5,6.5
+chevy c20,1970,usa,8,5.0,200,1985,15.0,23.5
+chevrolet malibu,1978,usa,6,3.3,95,1431,18.2,11.5
+maxda rx3,1973,japan,3,1.1,90,963,13.5,13.1
+mercury zephyr 6,1979,usa,6,3.3,85,1356,18.2,11.9
+buick skyhawk,1975,usa,6,3.8,110,1378,15.0,11.2
+plymouth cricket,1971,Usa,4,1.5,70,887,20.5,9.0
+volvo diesel,1981,europe,6,2.4,76,1433,19.6,7.7
+ford maverick,1975,usa,6,4.1,72,1432,19.5,15.7
+dodge rampage,1982,usa,4,2.2,84,1041,11.6,7.4
+chevrolet caprice classic,1977,usa,8,5.0,145,1760,12.5,13.4
+chrysler lebaron town @ country (sw),1979,usa,8,5.9,150,1787,13.0,12.7
+opel manta,1973,europe,4,1.9,75,979,15.5,9.8
+toyota corona hardtop,1972,japan,4,1.9,95,1033,15.5,9.8
+datsun 280-zx,1980,japan,6,2.8,132,1320,11.4,7.2
+plymouth horizon tc3,1979,usa,4,1.7,70,975,14.9,6.8
+fiat 124b,1971,europe,4,1.4,76,937,14.5,7.8
+dodge coronet custom (sw),1974,usa,8,5.2,150,2022,13.5,16.8
+buick skylark,1977,usa,6,3.8,105,1554,16.9,11.5
+ford mustang gl,1982,usa,4,2.3,86,1266,15.6,8.7
+chevrolet vega 2300,1971,usa,4,2.3,90,1027,15.5,8.4
+triumph tr7 coupe,1980,europe,4,2.0,88,1134,15.1,6.7
+ford fairmont (auto),1978,usa,6,3.3,85,1345,15.8,11.6
+datsun 810 maxima,1981,japan,6,2.4,120,1329,13.8,9.7
+ford thunderbird,1977,usa,8,5.8,149,1966,14.5,14.7
+mercury monarch,1975,usa,6,4.1,72,1557,21.0,15.7
+mazda rx-7 gs,1980,japan,3,1.1,100,1098,12.5,9.9
+toyota corona mark ii,1970,japan,4,1.9,95,1076,15.0,9.8
+bmw 320i,1977,europe,4,2.0,110,1179,12.8,10.9
+buick century special,1978,usa,6,3.8,105,1533,15.8,11.4
+chevrolet vega,1972,usa,4,2.3,90,1092,19.5,11.8
+triumph tr7 coupe,1980,europe,4,2.0,88,1134,15.1,6.7
+peugeot 304,1971,europe,4,1.3,70,941,19.5,7.8
+plymouth volare custom,1977,usa,6,3.7,100,1647,17.7,12.4
+ford mustang ii 2+2,1977,usa,4,2.3,89,1250,15.8,9.2
+dodge coronet custom,1973,usa,8,5.2,150,1713,12.5,15.7
+dodge coronet brougham,1976,usa,8,5.2,150,1901,13.0,14.7
+peugeot 504,1975,europe,4,2.0,88,1341,17.0,10.2
+datsun f-10 hatchback,1977,japan,4,1.4,70,882,16.8,7.0
+chevrolet citation,1979,usa,6,2.8,115,1177,11.3,8.2
+chevrolet vega,1973,usa,4,2.3,72,1089,19.5,11.2
+toyota celica gt,1982,japan,4,2.4,96,1209,13.9,7.4
+datsun b210,1974,japan,4,1.3,67,885,19.0,7.6
+plymouth horizon,1979,Usa,4,1.7,70,998,13.2,6.9
+hi 1200d,1970,usa,8,5.0,193,2146,18.5,26.1
+plymouth fury iii,1971,usa,8,5.2,150,1858,13.0,16.8
+amc rebel sst,1970,usa,8,5.0,150,1557,12.0,14.7
+saab 99e,1970,europe,4,1.7,95,1077,17.5,9.4
+ford ltd,1975,usa,8,5.8,148,2112,13.5,16.8
+amc concord dl,1982,usa,4,2.5,?,1377,20.5,10.2
+oldsmobile cutlass supreme,1977,usa,8,4.3,110,1842,19.0,13.8
+buick opel isuzu deluxe,1977,usa,4,1.8,80,978,14.8,7.8
+mercury grand marquis,1979,usa,8,5.8,138,1794,13.2,14.3
+fiat 124 sport coupe,1973,europe,4,1.6,90,1027,15.5,9.0
+audi 100ls,1975,europe,4,1.9,95,1222,15.0,10.2
+ford pinto (sw),1972,usa,4,2.0,86,1086,16.0,10.7
+fiat 124 tc,1974,europe,4,1.9,75,1019,14.0,9.0
+dodge omni,1978,usa,4,1.7,75,1012,14.5,7.6
+buick estate wagon (sw),1979,usa,8,5.7,155,1978,14.9,13.9
+subaru dl,1980,japan,4,1.6,67,973,18.0,7.0
+mercury marquis brougham,1973,usa,8,7.0,198,2246,11.5,19.6
+vokswagen rabbit,1980,europe,4,1.5,62,837,15.3,7.9
+datsun 200-sx,1978,japan,4,2.0,97,1091,14.9,9.8
+subaru dl,1977,JAPAN,4,1.6,67,900,16.4,7.8
+chevrolet chevette,1977,usa,4,1.6,63,930,17.0,7.7
+vw rabbit custom,1979,europe,4,1.5,71,873,14.0,7.4
+oldsmobile cutlass ciera (diesel),1982,USA,6,4.3,85,1368,17.0,6.2
+datsun 710,1974,japan,4,1.4,61,909,19.0,7.4
+pontiac astro,1975,usa,4,2.3,78,1176,18.5,10.2
+plymouth sapporo,1978,usa,4,2.6,105,1245,16.7,10.1
+datsun b-210,1976,japan,4,1.4,70,903,17.0,7.4
+cadillac seville,1976,usa,8,5.7,180,1987,12.1,14.3
+volkswagen type 3,1972,europe,4,1.6,54,1022,23.5,10.2
+oldsmobile cutlass ls,1981,usa,8,5.7,105,1690,19.0,8.8
+ford gran torino (sw),1972,usa,8,4.9,140,1948,16.0,18.1
+renault 12 (sw),1972,europe,4,1.6,69,993,18.0,9.0
+ford maverick,1976,usa,6,3.3,81,1366,17.6,9.8
+chevrolet nova custom,1973,usa,6,4.1,100,1487,18.0,14.7
+datsun 510 (sw),1972,japan,4,1.6,92,1038,17.0,8.4
+opel 1900,1971,europe,4,1.9,90,963,14.0,8.4
+ford fiesta,1978,usa,4,1.6,66,816,14.4,6.5
+chevrolet citation,1981,usa,6,2.8,110,1236,12.6,10.0
+fiat 128,1974,europe,4,1.5,75,956,15.5,9.8
+ford pinto,1976,usa,4,2.3,72,1163,13.6,8.9
+toyota corolla 1200,1971,Japan,4,1.2,65,804,19.0,7.6
+renault 18i,1981,europe,4,1.6,?,1052,15.8,6.8
+amc matador (sw),1974,usa,8,5.0,150,1931,15.5,16.8
+toyota cressida,1981,japan,6,2.8,116,1315,12.6,9.3
+chevrolet chevelle malibu classic,1976,usa,8,5.0,140,1912,13.0,13.4
+dodge charger 2.2,1982,usa,4,2.2,84,1075,13.0,6.5
+ford pinto,1975,usa,6,2.8,97,1354,14.5,13.1
+mazda glc custom,1982,japan,4,1.5,68,894,17.6,7.6
+amc ambassador sst,1972,usa,8,5.0,150,1666,11.5,13.8
+ford fairmont,1980,usa,4,2.3,88,1302,18.1,8.9
+chevrolet monza 2+2,1975,usa,8,4.3,110,1461,13.5,11.8
+plymouth duster,1973,usa,6,3.2,95,1317,16.0,10.2
+honda civic (auto),1982,japan,4,1.5,67,891,15.7,7.4
+toyota corolla 1600 (sw),1972,japan,4,1.6,88,953,16.5,8.7
+chevrolet monte carlo s,1973,usa,8,5.7,145,1852,13.0,15.7
+renault lecar deluxe,1980,europe,4,1.4,?,832,17.3,5.8
+amc hornet,1973,usa,6,3.8,100,1336,16.0,13.1
+ford fairmont (man),1978,usa,4,2.3,88,1234,15.4,9.4
+audi fox,1974,europe,4,1.6,83,1007,16.5,8.1
+plymouth duster,1970,usa,6,3.2,95,1285,15.5,10.7
+peugeot 505s turbo diesel,1981,europe,4,2.3,80,1465,20.4,8.4
+ford granada ghia,1976,usa,6,4.1,78,1621,21.0,13.1
+toyota celica gt liftback,1978,japan,4,2.2,95,1141,14.8,11.1
+amc matador,1973,usa,8,5.0,150,1666,11.5,16.8
+amc matador,1971,usa,6,3.8,100,1491,15.5,13.1
+plymouth satellite,1970,usa,8,5.2,150,1559,11.0,13.1
+chevrolet impala,1972,usa,8,5.7,165,1939,12.0,18.1
+buick skylark limited,1979,usa,4,2.5,90,1211,16.0,8.3
+chevrolet bel air,1975,usa,8,5.7,145,2014,14.0,15.7
+oldsmobile omega brougham,1979,usa,6,2.8,115,1225,12.9,8.8
+datsun 710,1975,japan,4,2.0,97,1154,17.0,9.8
+chevrolet chevette,1978,Usa,4,1.6,68,978,16.5,7.8
+chevrolet chevelle concours (sw),1972,USA,8,5.0,130,1859,14.0,18.1
+dodge colt m/m,1977,usa,4,1.6,83,941,15.9,7.0
+ford country,1973,usa,8,6.6,167,2225,12.5,19.6
+oldsmobile cutlass salon brougham,1978,usa,8,4.3,110,1526,15.5,11.8
+honda accord cvcc,1977,japan,4,1.6,68,928,18.5,7.5
+amc hornet,1970,usa,6,3.3,97,1258,15.5,13.1
+ford granada,1977,Usa,6,4.1,98,1599,19.0,12.7
+honda accord,1980,japan,4,1.8,72,1039,17.0,7.3
+plymouth fury,1975,usa,6,3.7,95,1717,19.0,13.1
+ford gran torino,1973,usa,8,4.9,137,1833,14.5,16.8
+mercedes benz 300d,1979,europe,5,3.0,77,1601,20.1,9.3
+volkswagen super beetle,1973,europe,4,1.6,46,885,21.0,9.0
+amc matador,1975,usa,6,4.2,110,1692,19.0,15.7
+chrysler newport royal,1972,usa,8,6.6,190,2006,12.5,18.1
+chevrolet chevelle malibu classic,1974,usa,6,4.1,100,1715,17.0,14.7
+amc hornet,1976,usa,6,3.8,90,1399,17.6,10.5
+ford ranger,1982,usa,4,2.0,79,1191,18.6,8.4
+ford gran torino (sw),1974,usa,8,4.9,140,2104,16.0,16.8
+ford futura,1978,USA,8,4.9,139,1454,11.2,13.0
+datsun pl510,1970,japan,4,1.6,88,966,14.5,8.7
+datsun 200sx,1981,japan,4,2.0,100,1186,14.8,7.1
+peugeot 504,1970,europe,4,1.8,87,1212,17.5,9.4
+volkswagen model 111,1971,europe,4,1.6,60,832,19.0,8.7
+plymouth horizon 4,1981,usa,4,1.7,63,1005,14.9,6.8
+dodge aries wagon (sw),1981,usa,4,2.6,92,1188,14.4,9.1
+ford mustang cobra,1980,usa,4,2.3,?,1318,14.3,10.0
+datsun 810,1977,japan,6,2.4,97,1277,14.5,10.7
+subaru,1974,japan,4,1.8,93,1085,15.5,9.0
+toyota corona,1978,JAPAN,4,2.2,95,1161,14.2,8.6
+chevrolet cavalier 2-door,1982,usa,4,1.8,88,1086,18.0,6.9
+plymouth valiant,1973,usa,6,3.7,105,1416,16.5,13.1
+mazda 626,1980,japan,4,2.0,75,1153,17.5,7.5
+saab 99le,1973,europe,4,2.0,110,1207,14.0,9.8
+mercury capri v6,1973,usa,6,2.5,107,1121,14.0,11.2
+amc pacer d/l,1976,usa,6,4.2,95,1448,17.8,13.4
+buick regal sport coupe (turbo),1978,usa,6,3.8,165,1563,13.4,13.3
+toyota carina,1973,japan,4,1.6,88,1034,19.0,11.8
+toyota corona liftback,1980,japan,4,2.2,90,1230,15.5,7.9
+chrysler new yorker brougham,1973,usa,8,7.2,215,2148,11.0,18.1
+honda civic cvcc,1975,japan,4,1.5,53,814,17.5,7.1
+plymouth duster,1974,usa,6,3.2,95,1407,16.5,11.8
+volkswagen dasher,1977,europe,4,1.6,78,993,14.1,7.7
+buick century limited,1982,USA,6,3.0,110,1336,16.4,9.4
+chevrolet caprice classic,1973,usa,8,6.6,150,2025,12.0,18.1
+datsun 310 gx,1982,japan,4,1.5,67,905,16.2,6.2
+plymouth reliant,1981,usa,4,2.2,84,1129,15.7,8.6
+pontiac j2000 se hatchback,1982,usa,4,1.8,85,1168,16.2,7.6
+peugeot 604sl,1978,europe,6,2.7,133,1547,15.8,14.5
+toyota mark ii,1976,japan,6,2.6,108,1329,15.5,12.4
+mercedes-benz 240d,1980,Europe,4,2.4,67,1474,21.8,7.8
+amc gremlin,1970,usa,6,3.3,90,1201,15.0,11.2
+plymouth volare,1978,usa,6,3.7,100,1556,17.2,11.5
+volkswagen rabbit custom diesel,1978,europe,4,1.5,48,900,21.5,5.5
+ford maverick,1974,usa,6,3.3,?,1304,17.0,11.2
+vw dasher (diesel),1980,europe,4,1.5,48,1059,23.7,5.4
+peugeot 504 (sw),1972,europe,4,2.0,87,1351,19.5,11.2
+amc spirit dl,1979,usa,4,2.0,80,1211,15.0,8.6
+chrysler lebaron medallion,1982,usa,4,2.6,92,1173,14.5,9.0
+volvo 245,1976,europe,4,2.1,102,1429,15.7,11.8
+cadillac eldorado,1979,usa,8,5.7,125,1769,17.4,10.2
+amc concord dl 6,1979,USA,6,3.8,90,1481,18.2,11.6
+ford pinto runabout,1972,Usa,4,2.0,86,1010,16.5,11.2
+volkswagen jetta,1981,europe,4,1.7,74,993,14.2,7.1
+plymouth fury gran sedan,1973,usa,8,5.2,150,1922,14.5,16.8
+dodge colt,1980,usa,4,2.6,105,1270,14.4,8.4
+dodge st. regis,1979,usa,8,5.2,135,1737,15.2,12.9
+oldsmobile delta 88 royale,1972,usa,8,5.7,160,2021,13.5,19.6
+ford torino 500,1971,usa,6,4.1,88,1498,15.5,12.4
+ford galaxie 500,1971,usa,8,5.8,153,1884,13.5,16.8
+buick century,1975,usa,6,3.8,110,1772,21.0,13.8
+dodge aspen 6,1979,usa,6,3.7,110,1524,16.6,11.4
+plymouth 'cuda 340,1970,usa,8,5.6,160,1637,8.0,16.8
+toyota corona,1974,japan,4,1.2,52,748,16.5,7.6
+audi 5000,1978,europe,5,2.1,103,1284,15.9,11.6
+pontiac lemans v6,1979,usa,6,3.8,115,1472,15.4,10.9
+chrysler cordoba,1977,usa,8,6.6,190,1962,12.2,15.2
+amc hornet,1974,usa,6,3.8,100,1316,16.0,12.4
+audi 5000s (diesel),1980,europe,5,2.0,67,1338,19.9,6.5
+capri ii,1976,usa,4,2.3,92,1167,14.9,9.4
+chevrolet vega (sw),1971,usa,4,2.3,72,1092,19.0,10.7
+toyota corolla liftback,1977,japan ,4,1.6,75,1027,18.2,9.0
+chevrolet cavalier wagon,1982,usa,4,1.8,88,1198,18.6,8.7
+mazda 626,1981,japan,4,2.0,74,1195,18.3,7.4
+amc pacer,1975,usa,6,3.8,90,1457,17.0,12.4
+chevrolet nova,1974,usa,6,4.1,100,1513,17.0,15.7
+opel manta,1974,europe,4,1.6,78,1043,14.5,9.0
+plymouth fury iii,1970,usa,8,7.2,215,1956,8.5,16.8
+datsun 210 mpg,1981,japan,4,1.4,65,896,19.4,6.4
+mazda rx-4,1977,japan,3,1.3,110,1234,13.5,10.9
+datsun 210,1979,japan,4,1.4,65,916,19.2,7.4
+volvo 244dl,1975,europe,4,2.0,98,1336,14.5,10.7
+volkswagen dasher,1975,europe,4,1.5,71,1008,16.5,9.4
+dodge colt hatchback custom,1979,usa,4,1.6,80,869,14.4,6.6
+pontiac catalina,1970,usa,8,7.5,225,2007,10.0,16.8
+pontiac catalina,1975,usa ,8,6.6,170,2117,11.5,14.7
+dodge d200,1970,usa,8,5.2,210,1988,13.5,21.4
+maxda glc deluxe,1979,japan,4,1.4,65,896,15.2,6.9
+ford escort 2h,1981,usa,4,1.6,65,1080,20.7,7.9
+dodge colt hardtop,1972,usa,4,1.6,80,964,17.0,9.4
+toyota corolla,1976,japan,4,1.6,75,978,16.4,8.4
+plymouth fury iii,1972,usa ,8,5.2,150,1876,13.5,15.7
+toyouta corona mark ii (sw),1972,japan,4,2.0,97,1137,14.5,10.2
+chevy s-10,1982,usa,4,2.0,82,1234,19.4,7.6
+chevy c10,1976,usa,8,5.7,145,1839,12.0,18.1
+dodge aries se,1982,Usa,4,2.2,84,1145,16.0,8.1
+chevrolet nova,1975,usa,6,4.1,105,1569,16.0,13.1
+ford mustang,1971,usa,6,4.1,88,1424,14.5,13.1
+plymouth volare premier v8,1976,Usa,8,5.2,150,1787,13.2,18.1
+mazda glc deluxe,1978,japan,4,1.3,52,900,19.4,7.2
+toyota corona,1971,japan,4,1.9,95,1011,14.0,9.4
+buick skylark 320,1970,usa,8,5.7,165,1675,11.5,15.7
+toyota corona,1975,japan,4,2.2,96,1226,13.5,9.8
+amc concord d/l,1978,usa,6,4.2,120,1547,15.1,13.0
+buick estate wagon (sw),1970,usa,8,7.5,225,1400,10.0,16.8
+chevrolet cavalier,1982,usa,4,1.8,88,1182,19.6,8.4
+amc ambassador dpl,1970,usa,8,6.4,190,1746,8.5,15.7
+dodge colt,1974,usa,4,1.5,75,964,14.5,8.4
+mercury zephyr,1978,usa,6,3.3,85,1393,16.7,11.3
+dodge magnum xe,1978,usa,8,5.2,140,1851,13.7,13.4
+pontiac phoenix,1982,usa,4,2.5,90,1241,18.0,8.7
+buick electra 225 custom,1973,usa,8,7.5,225,2246,11.0,19.6
+plymouth satellite custom,1971,usa,6,3.7,105,1560,15.5,14.7
+amc ambassador brougham,1973,usa,8,5.9,175,1733,11.0,18.1
+ford granada l,1982,usa,6,3.8,112,1286,14.7,10.7
+volkswagen scirocco,1978,europe,4,1.5,71,903,14.9,7.5
+toyota corolla,1982,japan,4,1.8,70,1018,16.9,6.9
+datsun 510 hatchback,1980,Japan,4,2.0,92,1104,15.0,6.4
+plymouth reliant,1981,usa,4,2.2,84,1082,12.9,7.8
+pontiac grand prix,1973,usa,8,6.6,230,1941,9.5,14.7
+ford pinto,1975,usa,4,2.3,83,1197,17.0,10.2
+amc hornet sportabout (sw),1971,usa,6,4.2,110,1344,13.5,13.1
+chevroelt chevelle malibu,1975,usa,6,4.1,105,1768,18.5,14.7
+dodge monaco brougham,1977,usa,8,5.2,145,1878,13.7,15.2
+pontiac phoenix,1979,usa,4,2.5,90,1159,13.2,7.0
+fiat 128,1973,europe,4,1.1,49,847,19.5,8.1
+ford pinto,1971,usa,4,1.6,?,928,19.0,9.4
+volkswagen 411 (sw),1972,europe,4,2.0,76,1139,18.0,10.7
+dodge aspen,1980,usa,6,3.7,90,1534,18.7,12.3
+pontiac catalina,1972,usa ,8,6.6,175,1989,12.0,16.8
+chevrolet monte carlo landau,1977,usa,8,5.7,170,1889,11.4,15.2
+renault 12tl,1976,europe,4,1.7,83,999,15.3,8.7
+datsun 510,1978,japan,4,2.0,97,1043,14.7,8.6
+dodge aspen se,1976,usa,6,3.7,100,1656,17.7,11.8
+mazda glc custom l,1982,japan,4,1.5,68,919,18.2,6.4
+dodge dart custom,1973,usa,8,5.2,150,1542,11.0,15.7
+ford fairmont futura,1982,usa,4,2.3,92,1300,16.4,9.8
+subaru,1981,japan,4,1.6,67,937,17.8,7.3
+plymouth grand fury,1975,USA,8,5.2,150,2040,14.5,14.7
+buick century 350,1973,usa,8,5.7,175,1860,13.0,18.1
+chevrolet concours,1977,usa,6,4.1,110,1597,16.4,13.4
+chevrolet monte carlo landau,1978,usa,8,5.0,145,1554,13.2,12.3
+mazda glc,1980,japan,4,1.4,65,957,17.9,5.0
+volvo 145e (sw),1972,europe,4,2.0,112,1330,14.5,13.1
+chevrolet citation,1980,usa,4,2.5,90,1215,16.5,8.4
+oldsmobile cutlass salon brougham,1979,usa,8,4.3,90,1551,22.2,9.8
+chevrolet malibu,1973,usa,8,5.7,145,1809,13.0,18.1
+amc hornet,1973,usa,6,3.8,100,1336,16.0,13.1
+fiat 131,1976,europe,4,1.8,86,1118,15.5,8.4
+plymouth custom suburb,1973,usa,8,5.9,170,2111,13.0,18.1
+mercury capri 2000,1971,usa,4,2.0,86,1007,14.0,10.2
+ford galaxie 500,1970,usa,8,7.0,198,1969,10.0,15.7
+ford maverick,1970,usa,6,3.3,85,1173,16.0,11.2
+pontiac sunbird coupe,1977,usa,4,2.5,88,1243,16.0,9.6
+toyota corolla,1980,japan,4,1.8,75,1027,15.2,7.3
+oldsmobile vista cruiser,1973,usa,8,5.7,180,2041,12.5,19.6
+amc matador,1974,usa,6,4.2,110,1647,18.0,14.7
+datsun 210,1980,japan,4,1.4,65,957,19.2,5.8
+buick skylark,1977,usa,6,3.8,105,1554,16.9,11.5
+ford f108,1976,usa,8,4.9,130,1755,15.0,18.1
+ford gran torino,1976,usa,8,5.8,152,1912,12.8,16.2
+honda prelude,1981,japan,4,1.8,75,1002,14.4,7.0
+ford fairmont 4,1979,usa,4,2.3,88,1311,17.3,10.5
+datsun pl510,1971,japan,4,1.6,88,966,14.5,8.7
+amc gremlin,1975,usa,6,3.8,100,1322,16.0,11.8
+saab 99le,1975,europe,4,2.0,115,1212,13.5,9.4
+ford maverick,1973,USA,6,4.1,88,1370,16.5,13.1
+vw rabbit,1976,europe,4,1.5,70,879,14.2,8.1
+peugeot 504,1976,europe,4,2.0,88,1483,21.9,12.4
+plymouth satellite sebring,1974,usa,6,3.7,105,1639,16.5,13.1
+plymouth horizon miser,1982,usa,4,1.7,63,964,14.7,6.2
+plymouth champ,1981,usa,4,1.4,64,850,16.4,6.0
+honda civic,1976,japan,4,1.5,53,814,17.4,7.1
+ford mustang ii,1975,USA,8,4.9,129,1437,12.0,18.1
+toyota corolla tercel,1980,japan,4,1.5,60,893,18.8,6.2
+ford gran torino,1974,usa,8,4.9,140,1878,14.0,14.7
+chevrolet caprice classic,1979,usa,8,5.0,130,1742,15.4,13.8
+toyota corolla 1200,1974,japan,4,1.2,65,833,21.0,7.4
+pontiac catalina brougham,1971,usa,8,6.6,175,2025,11.5,16.8
+dodge d100,1976,usa,8,5.2,150,1703,14.0,18.1
+ford country squire (sw),1971,usa,8,6.6,170,2153,12.0,18.1
+datsun 1200,1971,japan,4,1.2,69,732,18.0,6.7
+honda accord,1982,japan,4,1.8,75,1000,14.5,6.5
+peugeot 504,1979,europe,4,2.3,71,1447,24.8,8.6
+ford granada gl,1981,usa,6,3.3,88,1388,17.1,11.6
+fiat strada custom,1979,europe,4,1.5,69,966,14.7,6.3
+chevrolet chevelle malibu,1971,usa,6,4.1,100,1510,15.5,13.8
+amc concord,1980,usa,4,2.5,90,1362,20.1,9.7
+vw rabbit,1980,europe,4,1.6,76,973,14.7,5.7
+saab 99gle,1978,europe,4,2.0,115,1268,15.7,10.9
+oldsmobile omega,1973,usa,8,5.7,180,1662,11.0,21.4
+volkswagen dasher,1974,Europe,4,1.3,67,890,15.5,9.0
+datsun 610,1973,japan,4,1.8,94,1079,16.5,10.7
+ford escort 4w,1981,usa,4,1.6,65,928,16.2,6.8
+amc gremlin,1973,usa,6,3.8,100,1265,15.0,13.1
+chevrolet monte carlo,1970,Usa,8,6.6,150,1706,9.5,15.7
+oldsmobile starfire sx,1978,usa,4,2.5,85,1295,17.6,9.9
+pontiac firebird,1971,usa,6,4.1,100,1489,15.0,12.4
+volkswagen rabbit,1976,europe,4,1.6,71,828,12.2,8.0
+buick century,1981,usa,6,3.8,110,1549,15.8,10.5
+audi 100ls,1973,europe,4,1.9,91,1171,14.0,11.8
+audi 100 ls,1970,europe,4,1.8,90,1102,14.5,9.8
+dodge colt (sw),1972,usa,4,1.6,80,982,15.0,8.4
+ford pinto,1974,usa,4,2.0,80,1112,16.5,9.0
+honda civic 1500 gl,1980,japan,4,1.5,67,839,13.8,5.3
+pontiac grand prix lj,1977,usa,8,6.6,180,1914,11.1,14.7
+vw pickup,1982,europe,4,1.6,52,966,24.6,5.3
+ford ltd landau,1979,usa,8,4.9,129,1690,13.4,13.4
+toyota mark ii,1973,japan,6,2.6,122,1273,13.5,11.8
+amc gremlin,1971,usa,6,3.8,100,1195,13.0,12.4
+mercury lynx l,1982,usa,4,1.6,70,964,17.3,6.5
+ford torino,1970,usa,8,4.9,140,1564,10.5,13.8
+volkswagen 1131 deluxe sedan,1970,europe,4,1.6,46,832,20.5,9.0
+plymouth arrow gs,1977,usa,4,2.0,96,1043,15.5,9.2
+datsun pl510,1971,japan,4,1.6,88,966,14.5,8.7
+honda civic,1974,japan,4,2.0,97,1129,15.0,9.8
+mercury cougar brougham,1977,usa,8,4.9,130,1948,14.9,15.7
+datsun b210 gx,1978,japan,4,1.4,70,939,18.6,6.0
+toyota corolla,1981,japan,4,1.8,75,1066,16.8,7.3
+fiat x1.9,1974,europe,4,1.3,67,907,16.0,7.6
+audi 4000,1980,europe,4,1.6,78,992,15.8,6.9
+chevrolet malibu classic (sw),1979,usa,8,4.4,125,1635,15.0,12.3
+volkswagen rabbit custom,1977,europe ,4,1.6,78,880,14.5,8.1
+dodge challenger se,1970,usa,8,6.3,170,1616,10.0,15.7
+honda accord lx,1978,japan,4,1.6,68,968,16.6,8.0
+mazda rx2 coupe,1972,japan,3,1.1,97,1057,13.5,12.4
+pontiac phoenix lj,1978,usa,6,3.8,105,1603,19.2,12.3
+ford ltd,1973,usa,8,5.8,158,1979,13.0,18.1
+mazda glc 4,1981,japan,4,1.5,68,900,16.0,6.9
+chevrolet nova,1976,usa,6,4.1,105,1521,14.5,10.7
+amc concord,1978,usa,6,3.8,90,1456,17.2,12.1
+buick skylark,1981,usa,4,2.5,84,1195,16.4,8.8
+chevrolet camaro,1982,usa,4,2.5,90,1338,17.3,8.7
+chevrolet chevette,1976,usa,4,1.4,52,923,22.2,8.1
+toyota starlet,1981,japan,4,1.3,58,796,16.9,6.0
+buick century luxus (sw),1974,usa,8,5.7,150,2131,14.5,18.1
+dodge aspen,1978,usa,6,3.7,110,1642,18.7,12.6
+chevrolet impala,1971,usa ,8,5.7,165,1909,12.0,16.8
+pontiac ventura sj,1976,usa,6,4.1,110,1653,16.2,12.7
+volkswagen rabbit l,1982,europe,4,1.7,74,898,15.3,6.5
+ford country squire (sw),1979,usa,8,5.8,142,1839,14.3,15.2
+amc matador,1976,usa,8,5.0,120,1797,13.9,15.2
+mercury monarch ghia,1978,USA,8,4.9,139,1619,12.8,11.6
+ford pinto,1973,usa,4,2.0,85,1048,18.5,12.4
+opel 1900,1976,europe,4,1.9,81,1007,16.9,9.4
+plymouth valiant custom,1975,usa,6,3.7,95,1481,16.0,12.4
+datsun 310,1980,japan,4,1.4,65,916,16.4,6.3
+vw rabbit c (diesel),1980,europe,4,1.5,48,946,21.7,5.3
+plymouth valiant,1976,usa,6,3.7,100,1466,15.4,10.7
+pontiac safari (sw),1971,usa,8,6.6,175,2332,12.0,18.1
+volvo 264gl,1978,europe,6,2.7,125,1424,13.6,13.8
+chevrolet impala,1970,usa,8,7.4,220,1975,9.0,16.8
+dodge diplomat,1978,usa,8,5.2,140,1694,13.2,12.1
+chevrolet chevette,1980,usa,4,1.6,70,962,15.5,7.3
+plymouth satellite custom (sw),1972,usa,8,5.2,150,1849,14.0,16.8
+chevrolet chevelle malibu,1970,usa,8,5.0,130,1589,12.0,13.1
+honda civic,1982,japan,4,1.5,67,891,15.0,6.2
+buick lesabre custom,1972,usa,8,5.7,155,2042,13.5,18.1
+toyota corolla,1975,japan,4,1.6,75,985,16.0,8.1
+renault 5 gtl,1977,europe,4,1.3,58,828,18.6,6.5
+dodge monaco (sw),1971,usa,8,6.3,180,2248,11.5,19.6
+chrysler lebaron salon,1981,usa,6,3.7,85,1572,16.6,13.4
+honda civic 1300,1981,japan,4,1.3,60,798,16.1,6.7
+amc matador (sw),1972,USA,8,5.0,150,1765,12.5,15.7
+bmw 2002,1970,europe,4,2.0,113,1013,12.5,9.0
+dodge colt,1976,usa,4,1.6,79,1023,17.7,9.0
+toyota tercel,1981,japan,4,1.5,62,930,17.3,6.2
+chevrolet impala,1973,usa,8,6.6,150,2267,14.0,21.4
+mercedes-benz 280s,1976,europe,6,2.8,120,1733,16.7,14.3
+mercury marquis,1972,usa,8,7.0,208,2102,11.0,21.4
+ford f250,1970,usa,8,5.9,215,2093,14.0,23.5
+chevrolet woody,1976,usa,4,1.6,60,982,22.1,9.6
+volkswagen rabbit,1975,europe,4,1.5,70,879,14.0,8.1
